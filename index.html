@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+
+      <!-- Sky -->
+      <a-sky color="#87CEEB"></a-sky>
+
+      <!-- Ground -->
+      <a-plane rotation="-90 0 0" width="40" height="40" color="#3b7f3b"></a-plane>
+
+      <!-- Center Pavilion Structure -->
+      <a-cylinder position="0 1 -7" radius="4" height="2" color="#8be3b4"></a-cylinder>
+      <a-cone position="0 3 -7" radius-bottom="4" radius-top="0" height="2" color="#6ed49f"></a-cone>
+
+      <!-- Walkway to Center -->
+      <a-box position="0 0.15 -3.5" width="1" height="0.1" depth="7" color="#e5d4b8"></a-box>
+
+      <!-- Table -->
+      <a-cylinder id="table" position="0 1 0" radius="1.5" height="0.1" color="#8B4513"></a-cylinder>
+      <a-cylinder position="0 0 0" radius="0.15" height="2.1" color="#8B4513"></a-cylinder>
+
+      <!-- Chairs -->
+      <a-box position="-2.2 0 0" depth="0.5" height="3" width="0.5" color="#8B5719" rotation="-10 0 0"></a-box>
+      <a-box position="-1.8 0 0" depth="0.5" height="1" width="0.5" color="#8B5719" rotation="-10 0 0"></a-box>
+      <a-box position="2.2 0 0" depth="0.5" height="3" width="0.5" color="#8B5719" rotation="-10 0 0"></a-box>
+      <a-box position="1.8 0 0" depth="0.5" height="1" width="0.5" color="#8B5719" rotation="-10 0 0"></a-box>
+      
+      <!-- Milo Tin -->
+      <a-cylinder position="-0.4 1.2 0.2" radius="0.18" height="0.3" color="green"></a-cylinder>
+      <a-text value="MILO" position="-0.55 1.4 0" scale="0.5 0.5 0.5" color="white"></a-text>
+
+      <!-- Milk Tin -->
+      <a-cylinder position="0.4 1.2 0.2" radius="0.15" height="0.25" color="white"></a-cylinder>
+      <a-text value="MILK" position="0.25 1.4 0" scale="0.5 0.5 0.5" color="blue"></a-text>
+
+      <!-- Two Cups -->
+      <a-cylinder position="-1 1.2 0.3" radius="0.1" height="0.25" color="yellow"></a-cylinder>
+      <a-text value="cup" position="-1.1 1.45 0.3" scale="0.5 0.5 0.5" color="black"></a-text>
+      <a-cylinder position="1 1.2 0.3" radius="0.1" height="0.25" color="yellow"></a-cylinder>
+      <a-text value="cup" position="0.95 1.35 0" scale="0.5 0.5 0.5" color="black"></a-text>
+
+
+
+      <!-- Camera -->
+      <a-entity position="0 1.6 5">
+        <a-camera></a-camera>
+      </a-entity>
+
+    </a-scene>
+  </body>
+</html>
